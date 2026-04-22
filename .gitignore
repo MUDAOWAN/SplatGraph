@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+*.so
+build/
+dist/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
